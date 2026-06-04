@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>¿Me amas?</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;text-align:center;padding:2rem}
+    h1{font-size:2rem}
+    button{font-size:1.1rem;padding:.6rem 1rem;margin:.5rem;cursor:pointer}
+    #emoji{font-size:4rem;margin-top:1.25rem}
+    #message{font-size:1.4rem;margin-top:.5rem}
+  </style>
+</head>
+<body>
+  <h1>¿Me amas?</h1>
+  <button id="yes">Sí</button>
+  <button id="no">No</button>
+  <div id="emoji" aria-hidden="true"></div>
+  <div id="message" aria-live="polite"></div>
+
+  <script>
+    const yes = document.getElementById('yes');
+    const no = document.getElementById('no');
+    const emoji = document.getElementById('emoji');
+    const msg = document.getElementById('message');
+
+    yes.addEventListener('click', () => {
+      emoji.textContent = '😊';
+      msg.textContent = 'Te amooooo';
+    });
+
+    no.addEventListener('click', () => {
+      emoji.textContent = '😢';
+      msg.textContent = 'Me odias';
+    });
+  </script>
+</body>
+</html>
